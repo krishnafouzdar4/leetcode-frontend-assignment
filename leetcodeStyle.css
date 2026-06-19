@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: rgb(93, 89, 89);
+}
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 15px 40px;
+    background-color: rgb(41, 38, 38);
+}
+.menuBar{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+
+    font-weight: normal;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.logo img {
+    width: 23px;
+    margin-right: 8px;
+}
+img[src*="fire"] {
+    height: 24px;
+    width: auto;
+}
+img[src*="profile-icon-png-898"]{
+    height: 24px;
+    width: auto;
+}
+.menu{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+
+
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+.search input{
+    width: 55px;
+    
+    padding: 4px;
+    border: 1px solid #413a3a;
+    border-radius: 5px;
+}
+
+.search img{
+    width: 16px;
+    opacity: 0.6;
+}
